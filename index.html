@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="YizhouJi's personal webpage for networking, distributed computing, and software projects.">
+  <title>YizhouJi | Personal Webpage</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Primary navigation">
+      <a class="brand" href="#top" aria-label="YizhouJi home">
+        <span class="brand-mark" aria-hidden="true">YJ</span>
+        <span>YizhouJi</span>
+      </a>
+
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#network">Network</a>
+      </div>
+
+      <button class="theme-button" id="theme-toggle" type="button" aria-label="Switch colour theme" aria-pressed="false">
+        <span aria-hidden="true">◐</span>
+      </button>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Personal webpage · Computing portfolio</p>
+          <h1>Building clear, reliable digital systems.</h1>
+          <p class="hero-text">
+            I am YizhouJi. This site presents my work and interests in networking,
+            distributed computing, and practical software development.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#projects">Explore projects</a>
+            <a class="button secondary" href="https://github.com/1880524">GitHub profile</a>
+          </div>
+        </div>
+
+        <div class="network-visual reveal" aria-label="Abstract network diagram">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <span class="node node-a">DNS</span>
+          <span class="node node-b">TCP</span>
+          <span class="node node-c">TLS</span>
+          <span class="node node-d">HTTP</span>
+          <div class="core"><span>YJ</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container split">
+        <div class="section-heading reveal">
+          <p class="eyebrow">About</p>
+          <h2>Learning by designing, testing, and analysing.</h2>
+        </div>
+        <div class="about-copy reveal">
+          <p>
+            My current work focuses on how applications communicate across networks.
+            I enjoy turning protocol concepts into working programs, measuring their
+            behaviour, and explaining the results with clear evidence.
+          </p>
+          <ul class="skill-list" aria-label="Technical interests">
+            <li>Python</li>
+            <li>HTML &amp; CSS</li>
+            <li>JavaScript</li>
+            <li>Socket programming</li>
+            <li>Wireshark</li>
+            <li>Git &amp; GitHub</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Selected work</p>
+          <h2>Projects grounded in working evidence.</h2>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card reveal">
+            <p class="project-number">01</p>
+            <h3>TCP and UDP Video Streaming</h3>
+            <p>
+              A Python socket application that transfers JPEG video frames between
+              Windows and Ubuntu using both reliable TCP streaming and application-level
+              UDP fragmentation and reassembly.
+            </p>
+            <div class="project-tags">
+              <span>Python</span><span>TCP/UDP</span><span>Wireshark</span>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <p class="project-number">02</p>
+            <h3>GitHub Pages Network Analysis</h3>
+            <p>
+              This responsive website is deployed through GitHub Pages and analysed
+              using DNS lookup, ping, route tracing, browser developer tools, and
+              packet capture.
+            </p>
+            <div class="project-tags">
+              <span>GitHub Pages</span><span>DNS</span><span>HTTPS</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="network">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">How this page arrives</p>
+          <h2>From a domain name to an encrypted webpage.</h2>
+        </div>
+
+        <div class="protocol-grid">
+          <article class="protocol-card reveal">
+            <span class="protocol-label">DNS</span>
+            <h3>Resolve</h3>
+            <p>The browser resolves the github.io domain to one or more server addresses.</p>
+          </article>
+          <article class="protocol-card reveal">
+            <span class="protocol-label">TCP</span>
+            <h3>Connect</h3>
+            <p>A reliable connection is established using the three-way handshake.</p>
+          </article>
+          <article class="protocol-card reveal">
+            <span class="protocol-label">TLS</span>
+            <h3>Secure</h3>
+            <p>TLS authenticates the server and encrypts the application traffic.</p>
+          </article>
+          <article class="protocol-card reveal">
+            <span class="protocol-label">HTTPS</span>
+            <h3>Deliver</h3>
+            <p>The HTML, CSS, and JavaScript are returned securely to the browser.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Designed and tested by YizhouJi.</p>
+      <p>© <span id="year">2026</span> · Hosted on GitHub Pages</p>
+    </div>
+  </footer>
+</body>
+</html>
